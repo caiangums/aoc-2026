@@ -1,9 +1,9 @@
 {
-  "name": "aoc-template",
-  "version": "6.0.0",
-  "description": "🎄Advent of Code Template",
+  "name": "aoc-2026",
+  "version": "1.0.0",
+  "description": "🎄Advent of Code 2026",
   "main": "index.js",
-  "repository": "https://github.com/caiangums/aoc-template.git",
+  "repository": "https://github.com/caiangums/aoc-2026.git",
   "author": "Ilê Caian https://caian.dev",
   "license": "MIT",
   "private": false,
