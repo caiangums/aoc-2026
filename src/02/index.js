@@ -11,12 +11,11 @@ const getDistanceFromInstructions = (instructions) => {
     const currIdx = WAYPOINTS.indexOf(curr)
     const nextIdx = WAYPOINTS.indexOf(next)
 
-    const currDistance = distance
     let nextDistance = 0
 
     if (currIdx === nextIdx) nextDistance += WAYPOINTS_MOD
 
-    if (currIdx < nextIdx) nextDistance += (nextIdx - currIdx)
+    if (currIdx < nextIdx) nextDistance += nextIdx - currIdx
 
     if (currIdx > nextIdx) nextDistance += WAYPOINTS_MOD - (currIdx - nextIdx)
 
