@@ -1,6 +1,6 @@
-# 🎄Advent of Code - Template
+# 🎄Advent of Code - 2026
 
-> Opinionated template for solving [Advent of Code](https://adventofcode.com/) with JS
+> _Solutions for the 2026 [Advent of Code](https://adventofcode.com/) with JS_
 
 ## Usage
 
